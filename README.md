@@ -42,6 +42,11 @@
 - **流媒体解锁**：解锁Netflix、Disney+、Hulu、HBO、Max、Paramount、AmazonPrime等主流流媒体。包括ChatGPT，让全球资源触手可及！
 - **超值赠送**：购买 3 个月以上套餐赠送 Netflix、Disney+ 独立车位；同时提供不限时纯流量包，月费低至 8 元以下；赠送 Emby 服务（含成人版），海量 4K 高清电影、电视剧、热门综艺实时更新.
 - **新用户福利**：新用户享 7.8 折（优惠码：`m78-22off`，永久有效）。
+- **超值活动**：
+  - 季付 85 折优惠 （优惠码：`season85`）。
+  - 半年付 82 折优惠 （优惠码：`halfyear82`）。
+  - 年付 8 折优惠 （优惠码：`year80`）。
+  - 有效期：即日起—2026/12/16
 - [👉 官网地址](https://invite.m78star.cn/#/register?code=TfURQ1ug)
 
 ### 5）[智连云](https://zzzzz8.com/register?code=sWdm0JKC)
@@ -51,12 +56,12 @@
 - **超值套餐**：有“纯流量”套餐。满足各类用户需求。
 - [👉 官网地址](https://zzzzz8.com/register?code=sWdm0JKC)
 
-### 6）[Liltpupu](https://liltpupuu.top/#/register?code=IoX959wk)
+### 6）[Liltpupu](https://liltpupu.top/#/register?code=IoX959wk)
 - **核心优势**：全大陆优质中转线路，不限速 SS 机场，确保 4K 视频秒开、8K 超清不卡顿.
 - **节点地区**：香港，台湾，日本，新加坡，美国，英国，瑞士，越南，意大利，韩国，西班牙，印度，德国，马来西亚，巴西，加拿大，俄罗斯，乌克兰，泰国，土耳其等。
 - **流媒体解锁**：解锁Netflix、Disney+、Hulu、HBO、Max、Paramount、AmazonPrime、DAZN等主流流媒体。 解锁 ChatGPT。
 - **超值套餐**：提供 **不限时纯流量一次性套餐**，随用随付，经济实惠！
-- [👉 官网地址](https://liltpupuu.top/#/register?code=IoX959wk)
+- [👉 官网地址](https://liltpupu.top/#/register?code=IoX959wk)
 
 ---
 
@@ -88,13 +93,13 @@
   - 新用户 8 折优惠码 （优惠码：`off20fornew`）。
 - [👉 官网地址](https://snaillink.net/register?code=EjntInlR)
 
-### 4）[StarTrail星轨](https://plinkc.sbs/#/register?code=BosKf4eJ)
+### 4）[StarTrail星轨](https://plinkc.top/#/register?code=BosKf4eJ)
 - **核心优势**：全中转大机场，拥有 100+ 节点，4K 视频无卡顿、8K 超清流畅。套餐可联系客服定制。
 - **节点地区**：香港，台湾，美国，日本，新加坡，韩国，越南，马来西亚，印度，德国，俄罗斯，英国，加拿大，乌克兰等。
 - **流媒体解锁**：解锁Netflix、Disney+、Hulu、HBO、Max、Paramount、AmazonPrime、DAZN等主流流媒体。 解锁 ChatGPT。
 - **超值福利**：有“纯流量”套餐，总量 1024G，大满足，符合各类用户需求。
 - **新手福利**: 永久 95 折优惠券 （优惠码：`Star95`）。
-- [👉 官网地址](https://plinkc.sbs/#/register?code=BosKf4eJ)
+- [👉 官网地址](https://plinkc.top/#/register?code=BosKf4eJ)
 
 ### 5）[猫熊网络加速器](https://sbnil.mxwlonline.top/v2/auth/sign-up?invite_code=LkNG)
 - **核心优势**：全中转大机场，拥有 100+ 节点 4K 视频无卡顿、8K 超清流畅。套餐可联系客服定制。
@@ -104,12 +109,12 @@
 - **新手福利**：注册即享 **3 天 5G 流量免费体验**！
 - [👉 官网地址](https://sbnil.mxwlonline.top/v2/auth/sign-up?invite_code=LkNG)
 
-### 6）[Eueu](https://eueuwith.top/#/register?code=4RIVYN3d)
+### 6）[Eueu](https://eueua.com/#/register?code=4RIVYN3d)
 - **核心优势**：全大陆优质中转线路，不限速 SS 机场，确保 4K 视频秒开、8K 超清不卡顿.
 - **节点地区**：香港，台湾，日本，新加坡，美国，英国，瑞士，越南，意大利，韩国，西班牙，印度，德国，马来西亚，巴西，加拿大，俄罗斯，乌克兰，泰国，土耳其等。
 - **流媒体解锁**：解锁Netflix、Disney+、Hulu、HBO、Max、Paramount、AmazonPrime、DAZN等主流流媒体。 解锁 ChatGPT。
 - **超值套餐**：提供 **不限时纯流量一次性套餐**，随用随付，经济实惠！7x12H在线客服服务支持!
-- [👉 官网地址](https://eueuwith.top/#/register?code=4RIVYN3d)
+- [👉 官网地址](https://eueua.com/#/register?code=4RIVYN3d)
 
 ### 7）[烤肠](https://www.kaochang.org/#/register?code=4ql9ZTfR)
 - **核心优势**：全大陆BGP三网中转优化大机场，最多可支持四台设备同时连接，4K秒开，工单秒回复，流媒体解锁支持。
