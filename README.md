@@ -77,7 +77,7 @@
 - **新用户福利**：注册即享 **3 天免费体验**，感受极速上网的震撼体验！
 - [👉 官网地址](https://www.dengta12.com/reg?ref=ET04KSQ3&utm_source=invite&utm_medium=referral&utm_campaign=web)
 
-### 2）[taffy塔菲云](https://vq.wanwan.biz.id/?code=qAqpoyoD)
+### 2）[Taffy塔菲云](https://vq.wanwan.biz.id/?code=qAqpoyoD)
 - **核心优势**：全节点低延时，三网大陆优化线路大机场。4k8k高峰期秒开，直播随便看。无日志，无审计，安全无忧！
 - **节点地区**：香港，日本，台湾，美国，新加坡，秘鲁，巴西，英国，西班牙，荷兰，德国，尼日利亚，意大利，芬兰，希腊，罗马尼亚，摩尔多瓦，乌克兰，土耳其，印度，越南，马来西亚，韩国，文莱，帕劳，澳大利亚，关岛，斐济。
 - **流媒体解锁**：全线节点解锁网飞，迪士尼，prime video，HBO MAX，tiktok，ins音频。
