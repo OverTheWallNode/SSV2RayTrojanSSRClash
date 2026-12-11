@@ -83,6 +83,9 @@
 - **流媒体解锁**：全线节点解锁网飞，迪士尼，prime video，HBO MAX，tiktok，ins音频。
 - **超值套餐**：提供 **不限时纯流量一次性套餐**，随用随付。
 - **新用户福利**：注册即享 **1GB 免费体验**，感受极速上网的震撼体验！
+- **超值活动**：
+  - 全站单次 3 元抵扣券/全套餐使用优惠 （优惠码：`taffy666`）。
+  - 全站除微光外季度及以上套餐折扣码 9 折优惠 （优惠码：`taffy不烧心`）。
 - [👉 官网地址](https://vq.wanwan.biz.id/?code=qAqpoyoD)
 
 ### 3）[Nowhere Network](https://app.nowhere.best/#/register?code=0ffAoZrp)
