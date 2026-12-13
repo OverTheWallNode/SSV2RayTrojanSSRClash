@@ -63,21 +63,21 @@
 - **超值套餐**：提供 **不限时纯流量一次性套餐**，随用随付，经济实惠！
 - [👉 官网地址](https://liltpupu.top/#/register?code=IoX959wk)
 
+### 7）[FlyintPro](https://go.flyintpro01.com/#/register?code=rOKCrZ8D)
+- **核心优势**：老牌高质量SS协议全专线IEPL大机场，服务器0日志记录，性价比高。
+- **节点地区**：香港，台湾，日本，新加坡，美国，韩国，法国，意大利，哈萨克斯坦，巴西，印度尼西亚，德国，英国，加拿大，土耳其，俄罗斯，澳大利亚，瑞士，马来西亚，菲律宾，泰国，越南，乌克兰，印度等。
+- **流媒体解锁**：解锁Netflix、Disney+、Hulu、HBO、Max、Paramount、AmazonPrime、DAZN等主流流媒体。 解锁 ChatGPT。
+- **超值套餐**：提供 **不限时纯流量一次性套餐**，随用随付，经济实惠！
+- **新用户福利**：现在注册除了免费试用，还有共享美区 APPID 可下载 shadowrocket 小火箭。
+- [👉 官网地址](https://go.flyintpro01.com/#/register?code=rOKCrZ8D)
+
 ---
 
 ## 中级机场区 —— 稳定高速、性价比之选
 
 **中级机场区** 适合日常办公、影音娱乐与流媒体观影的广大用户。价格亲民且稳定性出色，即使在敏感时期也能保障基本上网体验，让你随时随地畅享网络自由！
 
-### 1）[灯塔加速器](https://www.dengta12.com/reg?ref=ET04KSQ3&utm_source=invite&utm_medium=referral&utm_campaign=web)
-- **核心优势**：多入口容灾、智能选路，专为跨境办公、远程协作与业务出海提供稳定可靠的网络通道大机场，全平台覆盖，99.9%服务可用性，快的离谱，稳的无聊
-- **节点地区**：香港，日本，台湾，美国，新加坡，泰国，马来西亚，德国，意大利，菲律宾，澳大利亚，英国，韩国，印度尼西亚等。
-- **流媒体解锁**：支持 Netflix、Disney+、Hulu、HBO、Max、Paramount、AmazonPrime、DAZN、动画疯等主流流媒体，支持chatgpt, claude等AI。
-- **超值套餐**：提供 **纯流量套餐**，一直用直到用完，提供**专线独享套餐**，完全个人独享，不与其他人共享，再也不用担心IP不干净。
-- **新用户福利**：注册即享 **3 天免费体验**，感受极速上网的震撼体验！
-- [👉 官网地址](https://www.dengta12.com/reg?ref=ET04KSQ3&utm_source=invite&utm_medium=referral&utm_campaign=web)
-
-### 2）[Taffy塔菲云](https://vq.wanwan.biz.id/?code=qAqpoyoD)
+### 1）[Taffy塔菲云](https://vq.wanwan.biz.id/?code=qAqpoyoD)
 - **核心优势**：全节点低延时，三网大陆优化线路大机场。4k8k高峰期秒开，直播随便看。无日志，无审计，安全无忧！
 - **节点地区**：香港，日本，台湾，美国，新加坡，秘鲁，巴西，英国，西班牙，荷兰，德国，尼日利亚，意大利，芬兰，希腊，罗马尼亚，摩尔多瓦，乌克兰，土耳其，印度，越南，马来西亚，韩国，文莱，帕劳，澳大利亚，关岛，斐济。
 - **流媒体解锁**：全线节点解锁网飞，迪士尼，prime video，HBO MAX，tiktok，ins音频。
@@ -88,7 +88,7 @@
   - 全站除微光外季度及以上套餐折扣码 9 折优惠 （优惠码：`taffy不烧心`）。
 - [👉 官网地址](https://vq.wanwan.biz.id/?code=qAqpoyoD)
 
-### 3）[Nowhere Network](https://app.nowhere.best/#/register?code=0ffAoZrp)
+### 2）[Nowhere Network](https://app.nowhere.best/#/register?code=0ffAoZrp)
 - **核心优势**：高端深港 IEPL 专线，采用 SS 协议，4K 清晰不卡、8K 流畅，确保稳定的流媒体解锁体验.
 - **节点地区**：香港，日本，台湾，美国，新加坡，德国、意大利、印度、泰国、马来西亚、澳大利亚、墨西哥、巴西。
 - **流媒体解锁**：支持 Netflix、Disney+、Hulu、HBO、Max、Paramount、AmazonPrime、DAZN、动画疯等主流流媒体。
@@ -100,12 +100,20 @@
   - 活动时间：2026.12.12 — 2026.12.25
 - [👉 官网地址](https://app.nowhere.best/#/register?code=0ffAoZrp)
 
-### 4）[雨燕云](https://yuyan.co/#/register?code=cwo5rmvl)
+### 3）[雨燕云](https://yuyan.co/#/register?code=cwo5rmvl)
 - **核心优势**：智能BGP负载均衡，三网优化，最高速率 2000Mbps高端大机场。全球节点可选，全平台支持。
 - **节点地区**：香港，日本，台湾，美国，新加坡，菲律宾，印度尼西亚，德国，加拿大，韩国，越南，法国，土耳其，英国，泰国，马来西亚，荷兰，巴基斯坦，尼日利亚。
 - **流媒体解锁**：支持 Netflix、Disney+、Hulu、HBO、Max、Paramount、AmazonPrime、DAZN、动画疯、Crunchyroll等主流流媒体。
 - **超值套餐**：提供 **不限时纯流量一次性套餐**。一直用直到用完。
 - [👉 官网地址](https://yuyan.co/#/register?code=cwo5rmvl)
+
+### 4）[灯塔加速器](https://www.dengta12.com/reg?ref=ET04KSQ3&utm_source=invite&utm_medium=referral&utm_campaign=web)
+- **核心优势**：多入口容灾、智能选路，专为跨境办公、远程协作与业务出海提供稳定可靠的网络通道大机场，全平台覆盖，99.9%服务可用性，快的离谱，稳的无聊
+- **节点地区**：香港，日本，台湾，美国，新加坡，泰国，马来西亚，德国，意大利，菲律宾，澳大利亚，英国，韩国，印度尼西亚等。
+- **流媒体解锁**：支持 Netflix、Disney+、Hulu、HBO、Max、Paramount、AmazonPrime、DAZN、动画疯等主流流媒体，支持chatgpt, claude等AI。
+- **超值套餐**：提供 **纯流量套餐**，一直用直到用完，提供**专线独享套餐**，完全个人独享，不与其他人共享，再也不用担心IP不干净。
+- **新用户福利**：注册即享 **3 天免费体验**，感受极速上网的震撼体验！
+- [👉 官网地址](https://www.dengta12.com/reg?ref=ET04KSQ3&utm_source=invite&utm_medium=referral&utm_campaign=web)
 
 ### 5）[FastLink](https://flafflnk01.flaff9.cc/auth/register?code=je8N)
 - **核心优势**：Anycast 全球加速技术，BGP动态专线，节点速率高达 2Gbps，无论 4K 秒开还是 8K 超清视频，都能轻松应对！
@@ -139,14 +147,22 @@
 - **新手福利**：注册即享 **3 天 5G 流量免费体验**！
 - [👉 官网地址](https://sbnil.mxwlonline.top/v2/auth/sign-up?invite_code=LkNG)
 
-### 9）[魔戒](http://mojie.host/register?aff=PvsYeQN4)
+### 9）[bv机场](https://bv.invitevp.com/#/register?code=N5xQ5OsP)
+- **核心优势**：独家Hysteria和Hysteria2协议，高速不限速，无审计,高速专线大机场。
+- **节点地区**：香港，台湾，日本，新加坡，美国，韩国，德国，智利，马来西亚，法国，意大利，瑞典其等。
+- **流媒体解锁**：解锁Netflix、Disney+、Hulu等主流流媒体，轻松解锁全球影视内容。 解锁 ChatGPT。
+- **超值套餐**：：提供不限时永久**纯流量**套餐，半年付自动 8 折，年付自动 7 折，让你轻松尝鲜高品质网络体验！
+- **新手福利**：注册即享 **BestVPN AI 模型体验**！包括ChatGPT，Gemini，Grok，DeepSeek，通义千问，Claude等等
+- [👉 官网地址](https://vpinv.invitevp.com/#/register?code=N5xQ5OsP)
+
+### 10）[魔戒](http://mojie.host/register?aff=PvsYeQN4)
 - **核心优势**：不限速、纯流量计费，无到期限制，多人共享无压力，真正做到无限制上网。
 - **节点地区**：香港，日本，台湾，美国，新加坡，加拿大，德国，英国，土耳其，澳大利亚，朝鲜，意大利，葡萄牙，俄罗斯，哈萨克斯坦，乌克兰，以色列，阿根廷，尼日利亚等。
 - **流媒体解锁**：解锁Netflix、Disney+、Hulu等主流流媒体，轻松解锁全球影视内容。 解锁 ChatGPT。
 - **超低价格**：价格低至 1 元，让你轻松尝鲜高品质网络体验！
 - [👉 官网地址](http://mojie.host/register?aff=PvsYeQN4)
 
-### 10）[FSCloud](https://web.fscloud.app/#/register?code=mAMmbdAY)
+### 11）[FSCloud](https://web.fscloud.app/#/register?code=mAMmbdAY)
 - **核心优势**：传说中的一元机场，一元即可享受100G流量套餐， Netflix等主流流媒体解锁。使用最新的协议hysteria2，reality，更好的连接体验，更快的速度冲浪。
 - **节点地区**：包括：日本，新加坡，美国，德国，越南，泰国等。
 - **流媒体解锁**：解锁Netflix、Disney+、Hulu、HBO、Max、Paramount、AmazonPrime、DAZN等主流流媒体。 解锁 ChatGPT。
