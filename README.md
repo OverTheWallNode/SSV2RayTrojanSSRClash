@@ -52,12 +52,12 @@
 - **新用户福利**：新用户享 7.8 折（优惠码：`m78-22off`，永久有效）。
 - [👉 官网地址](https://invite.m78star.cn/#/register?code=TfURQ1ug)
 
-### 5）[智连云](https://zzzzz8.com/register?code=sWdm0JKC)
+### 5）[智连云](https://47.98.102.106:66/#/register?code=sWdm0JKC)
 - **核心优势**：全大陆中转，深港，京德专线，低延时高速稳定，4K 视频秒载，确保无卡顿、流畅的观影体验。
 - **节点地区**：香港，澳门，韩国，新加坡，日本，台湾，美国，越南，菲律宾，泰国，马来西亚，印度尼西亚，迪拜，印度，澳大利亚，加拿大，英国，墨西哥，法国，以色列，西班牙，德国，土耳其，荷兰，乌克兰，意大利，埃及，哈萨克斯坦等。
 - **流媒体解锁**：解锁Netflix、Disney+、Hulu等主流流媒体，轻松解锁全球影视内容。 解锁 ChatGPT。
 - **超值套餐**：有“纯流量”套餐。满足各类用户需求。
-- [👉 官网地址](https://zzzzz8.com/register?code=sWdm0JKC)
+- [👉 官网地址](https://zzzzz8.com/#/register?code=sWdm0JKC)
 
 ### 6）[FlyintPro](https://go.flyintpro01.com/#/register?code=rOKCrZ8D)
 - **核心优势**：老牌高质量SS协议全专线IEPL大机场，服务器0日志记录，性价比高。
