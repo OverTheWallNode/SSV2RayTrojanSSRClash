@@ -95,12 +95,14 @@
 - **超值套餐**：提供 **不限时纯流量一次性套餐**，随用随付，经济实惠！
 - [👉 官网地址](https://liltpupu.top/#/register?code=IoX959wk)
 
-### 3）[雨燕云](https://yuyan.co/#/register?code=cwo5rmvl)
-- **核心优势**：智能BGP负载均衡，三网优化，最高速率 2000Mbps高端大机场。全球节点可选，全平台支持。
-- **节点地区**：香港，日本，台湾，美国，新加坡，菲律宾，印度尼西亚，德国，加拿大，韩国，越南，法国，土耳其，英国，泰国，马来西亚，荷兰，巴基斯坦，尼日利亚。
-- **流媒体解锁**：支持 Netflix、Disney+、Hulu、HBO、Max、Paramount、AmazonPrime、DAZN、动画疯、Crunchyroll等主流流媒体。
-- **超值套餐**：提供 **不限时纯流量一次性套餐**。一直用直到用完。
-- [👉 官网地址](https://yuyan.co/#/register?code=cwo5rmvl)
+### 3）[Snaillink](https://snaillink.net/register?code=EjntInlR)
+- **核心优势**：IEPL 国际专线线路，不限速 SS 机场，面向高频使用与稳定需求场景，体验更稳、延迟更低。
+- **节点地区**：香港，澳门，台湾，日本，新加坡，美国，韩国，马来西亚，泰国，土耳其，印度尼西亚，英国，法国，澳大利亚，加拿大，波兰，瑞士，印度等。
+- **流媒体解锁**：解锁Netflix、Disney+、Hulu、HBO、、AmazonPrime等主流流媒体。 解锁 ChatGPT。
+- **新手福利**：新用户注册即可**免费试用 2小时 5GB流量**！
+- **超值活动**：
+  - 新用户 8 折优惠码 （优惠码：`off20fornew`）。
+- [👉 官网地址](https://snaillink.net/register?code=EjntInlR)
 
 ### 4）[Miaona](https://miaona.co/#/register?code=VeKwsak1)
 - **核心优势**：高端深港 IEPL 专线，采用 SS 协议，4K 清晰不卡、8K 流畅，确保稳定的流媒体解锁体验.
@@ -121,14 +123,16 @@
   - 新用户年付自动 8 折。
 - [👉 官网地址](https://flafflnk01.flaff9.cc/auth/register?code=je8N)
 
-### 6）[Snaillink](https://snaillink.net/register?code=EjntInlR)
-- **核心优势**：IEPL 国际专线线路，不限速 SS 机场，面向高频使用与稳定需求场景，体验更稳、延迟更低。
-- **节点地区**：香港，澳门，台湾，日本，新加坡，美国，韩国，马来西亚，泰国，土耳其，印度尼西亚，英国，法国，澳大利亚，加拿大，波兰，瑞士，印度等。
-- **流媒体解锁**：解锁Netflix、Disney+、Hulu、HBO、、AmazonPrime等主流流媒体。 解锁 ChatGPT。
-- **新手福利**：新用户注册即可**免费试用 2小时 5GB流量**！
+### 6）[SpeedCat](https://webinv02.sc-aff.cc/auth/register?code=7TiK)
+- **核心优势**：速度稳如闪电，高端全专线 IPLC，无倍率套路，打造原生节点大机场，带来极致网络体验！
+- **节点地区**：香港，台湾，日本，新加坡，美国，英国，马来西亚，土耳其等。
+- **流媒体全解锁**：解锁Netflix、Disney+、Hulu、HBO、Max、Paramount、AmazonPrime、DAZN、动画疯、Crunchyroll、Abema、DMM等主流流媒体。
+- **新用户福利**：注册即享 **3 天免费体验**（优惠码：`free`）。
 - **超值活动**：
-  - 新用户 8 折优惠码 （优惠码：`off20fornew`）。
-- [👉 官网地址](https://snaillink.net/register?code=EjntInlR)
+  - 新用户季付自动 95 折。
+  - 新用户半年付自动 9 折。
+  - 新用户年付自动 8 折。
+- [👉 官网地址](https://webinv02.sc-aff.cc/auth/register?code=7TiK)
 
 ### 7）[猫熊网络加速器](https://sbnil.mxwlonline.top/v2/auth/sign-up?invite_code=LkNG)
 - **核心优势**：全中转大机场，拥有 100+ 节点 4K 视频无卡顿、8K 超清流畅。套餐可联系客服定制。
@@ -146,17 +150,6 @@
 - **超值活动**：
   - 年付优惠 10%（优惠码：`9999`）。
 - [👉 官网地址](https://suixinfei.cc/#/register?code=lZCDAw1W)
-
-### 9）[SpeedCat](https://webinv02.sc-aff.cc/auth/register?code=7TiK)
-- **核心优势**：速度稳如闪电，高端全专线 IPLC，无倍率套路，打造原生节点大机场，带来极致网络体验！
-- **节点地区**：香港，台湾，日本，新加坡，美国，英国，马来西亚，土耳其等。
-- **流媒体全解锁**：解锁Netflix、Disney+、Hulu、HBO、Max、Paramount、AmazonPrime、DAZN、动画疯、Crunchyroll、Abema、DMM等主流流媒体。
-- **新用户福利**：注册即享 **3 天免费体验**（优惠码：`free`）。
-- **超值活动**：
-  - 新用户季付自动 95 折。
-  - 新用户半年付自动 9 折。
-  - 新用户年付自动 8 折。
-- [👉 官网地址](https://webinv02.sc-aff.cc/auth/register?code=7TiK)
 
 ---
 
