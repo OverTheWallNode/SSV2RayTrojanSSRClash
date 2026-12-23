@@ -93,12 +93,24 @@
   - 活动时间：2026.12.12 — 2026.12.25
 - [👉 官网地址](https://app.nowhere.best/#/register?code=0ffAoZrp)
 
-### 2）[Liltpupu](https://liltpupu.top/#/register?code=IoX959wk)
-- **核心优势**：全大陆优质中转线路，不限速 SS 机场，确保 4K 视频秒开、8K 超清不卡顿.
-- **节点地区**：香港，台湾，日本，新加坡，美国，英国，瑞士，越南，意大利，韩国，西班牙，印度，德国，马来西亚，巴西，加拿大，俄罗斯，乌克兰，泰国，土耳其等。
-- **流媒体解锁**：解锁Netflix、Disney+、Hulu、HBO、Max、Paramount、AmazonPrime、DAZN等主流流媒体。 解锁 ChatGPT。
-- **超值套餐**：提供 **不限时纯流量一次性套餐**，随用随付，经济实惠！
-- [👉 官网地址](https://liltpupu.top/#/register?code=IoX959wk)
+### 2）[Taffy塔菲云](https://vq.wanwan.biz.id/?code=qAqpoyoD)
+- **核心优势**：全节点低延时，三网大陆优化线路大机场。4k8k高峰期秒开，直播随便看。无日志，无审计，安全无忧！
+- **节点地区**：香港，日本，台湾，美国，新加坡，秘鲁，巴西，英国，西班牙，荷兰，德国，尼日利亚，意大利，芬兰，希腊，罗马尼亚，摩尔多瓦，乌克兰，土耳其，印度，越南，马来西亚，韩国，文莱，帕劳，澳大利亚，关岛，斐济。等。
+- **流媒体解锁**：全线节点解锁网飞，迪士尼，prime video，HBO MAX，tiktok，ins音频。 解锁 ChatGPT。
+- **超值套餐**：提供 不限时“纯流量”套餐，无月付、季付或年付限制，用多少算多少，让你尽享无限畅游！
+- **新用户福利**：注册即**享 1GB 免费体验**，感受极速上网的震撼体验！
+- **超值活动**：
+  - 全站单次 3 元抵扣券/全套餐使用优惠 （优惠码：`taffy666`）。
+  - 全站除微光外季度及以上套餐折扣码 9 折优惠 （优惠码：`taffy不烧心`）。
+- **圣诞 & 元旦跨年特惠活动**：
+  - 12.22 晚：限定套餐 Mini 首发
+  - 12.23：全场 8 折 + 限定套餐
+  - 12.24 平安夜：全场 8 折 + 限定 Pro
+  - 12.25 圣诞节：限定套餐补仓
+  - 01.01 元旦：元旦限定套餐
+  - 全场 8 折优惠（优惠码：`taffy双蛋盛宴`）。
+  - 活动时间：12.22 晚 — 01.01
+- [👉 官网地址](https://vq.wanwan.biz.id/?code=qAqpoyoD)
 
 ### 3）[Snaillink](https://snaillink.net/register?code=EjntInlR)
 - **核心优势**：IEPL 国际专线线路，不限速 SS 机场，面向高频使用与稳定需求场景，体验更稳、延迟更低。
@@ -165,27 +177,34 @@
   - 年付优惠 10%（优惠码：`9999`）。
 - [👉 官网地址](https://suixinfei.cc/#/register?code=lZCDAw1W)
 
----
+### 9）[Liltpupu](https://liltpupu.top/#/register?code=IoX959wk)
+- **核心优势**：全大陆优质中转线路，不限速 SS 机场，确保 4K 视频秒开、8K 超清不卡顿.
+- **节点地区**：香港，台湾，日本，新加坡，美国，英国，瑞士，越南，意大利，韩国，西班牙，印度，德国，马来西亚，巴西，加拿大，俄罗斯，乌克兰，泰国，土耳其等。
+- **流媒体解锁**：解锁Netflix、Disney+、Hulu、HBO、Max、Paramount、AmazonPrime、DAZN等主流流媒体。 解锁 ChatGPT。
+- **超值套餐**：提供 **不限时纯流量一次性套餐**，随用随付，经济实惠！
+- [👉 官网地址](https://liltpupu.top/#/register?code=IoX959wk)
 
-## 初级机场区 —— 主打便宜，量大管饱
-
-**初级机场区** 价格较低，流媒体解锁也能保证，节点只覆盖常用热门地区，以极致的价格搭建一扇通往世界的窗户，适合平时偶尔用用，需求不大的用户。
-
-### 1）[烤肠](https://www.kaochang.org/#/register?code=4ql9ZTfR)
+### 10）[烤肠](https://www.kaochang.org/#/register?code=4ql9ZTfR)
 - **核心优势**：全大陆BGP三网中转优化大机场，最多可支持四台设备同时连接，4K秒开，工单秒回复，流媒体解锁支持。
 - **节点地区**：美国，新加坡，香港，日本，台湾，法国，德国，英国，印度，澳大利亚等。
 - **流媒体解锁**：解锁Netflix、Disney+、Hulu等主流流媒体，轻松解锁全球影视内容。 解锁 ChatGPT。
 - **超低价格**：一元即可测试，最低8元/月，享有100G大流量，全节点可用。
 - [👉 官网地址](https://www.kaochang.org/#/register?code=4ql9ZTfR)
 
-### 2）[魔戒](http://mojie.host/register?aff=PvsYeQN4)
+---
+
+## 初级机场区 —— 主打便宜，量大管饱
+
+**初级机场区** 价格较低，流媒体解锁也能保证，节点只覆盖常用热门地区，以极致的价格搭建一扇通往世界的窗户，适合平时偶尔用用，需求不大的用户。
+
+### 1）[魔戒](http://mojie.host/register?aff=PvsYeQN4)
 - **核心优势**：不限速、纯流量计费，无到期限制，多人共享无压力，真正做到无限制上网。
 - **节点地区**：香港，日本，台湾，美国，新加坡，加拿大，德国，英国，土耳其，澳大利亚，朝鲜，意大利，葡萄牙，俄罗斯，哈萨克斯坦，乌克兰，以色列，阿根廷，尼日利亚等。
 - **流媒体解锁**：解锁Netflix、Disney+、Hulu等主流流媒体，轻松解锁全球影视内容。 解锁 ChatGPT。
 - **超低价格**：价格低至 1 元，让你轻松尝鲜高品质网络体验！
 - [👉 官网地址](http://mojie.host/register?aff=PvsYeQN4)
 
-### 3）[FSCloud](https://web.fscloud.app/#/register?code=mAMmbdAY)
+### 2）[FSCloud](https://web.fscloud.app/#/register?code=mAMmbdAY)
 - **核心优势**：传说中的一元机场，一元即可享受100G流量套餐， Netflix等主流流媒体解锁。使用最新的协议hysteria2，reality，更好的连接体验，更快的速度冲浪。
 - **节点地区**：包括：日本，美国，德国，巴西，泰国等。
 - **流媒体解锁**：解锁Netflix、Disney+、Hulu、HBO、Max、Paramount、AmazonPrime、DAZN等主流流媒体。 解锁 ChatGPT。
